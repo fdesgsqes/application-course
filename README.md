@@ -31,3 +31,7 @@ This is a prototype for local use. Treat shared links as credentials. Before hos
 ## Tests
 
 Run `node --test test.cjs` with Node.js 22 or later. The test uses a disposable database in a temporary directory.
+
+## Licence
+
+[MIT](LICENSE) © 2026 fdesgsqes. Vous pouvez utiliser, modifier et redistribuer le code, y compris à des fins commerciales, en conservant la mention de copyright et le texte de la licence. Les composants tiers restent soumis à leurs licences respectives.
