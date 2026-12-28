@@ -1,0 +1,474 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+        AB0000000000000000000011 = {isa = PBXBuildFile; fileRef = 000000000000000000000004; };
+		000000000000000000000016 /* CoursesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000001 /* CoursesApp.swift */; };
+		000000000000000000000017 /* CoursesBrowser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000002 /* CoursesBrowser.swift */; };
+		00000000000000000000001A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000003 /* Assets.xcassets */; };
+		00000000000000000000001E /* CoursesUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000006 /* CoursesUITests.swift */; };
+		000000000000000000000031 /* LiveCourseAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000030 /* LiveCourseAttributes.swift */; };
+		000000000000000000000033 /* LiveCourseAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000030 /* LiveCourseAttributes.swift */; };
+		000000000000000000000034 /* LiveCourseWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000032 /* LiveCourseWidget.swift */; };
+		000000000000000000000041 /* LiveCourseWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 000000000000000000000035 /* LiveCourseWidget.appex */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		000000000000000000000024 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000023 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 00000000000000000000001D;
+			remoteInfo = "Application Course";
+		};
+		00000000000000000000003E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000023 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 000000000000000000000036;
+			remoteInfo = LiveCourseWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		000000000000000000000040 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				000000000000000000000041 /* LiveCourseWidget.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000001 /* CoursesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoursesApp.swift; sourceTree = "<group>"; };
+		000000000000000000000002 /* CoursesBrowser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoursesBrowser.swift; sourceTree = "<group>"; };
+		000000000000000000000003 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		000000000000000000000004 /* iPhone.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = iPhone.js; sourceTree = "<group>"; };
+		000000000000000000000005 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		000000000000000000000006 /* CoursesUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoursesUITests.swift; sourceTree = "<group>"; };
+		000000000000000000000007 /* Application Course.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Application Course.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000008 /* CoursesUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CoursesUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000030 /* LiveCourseAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveCourseAttributes.swift; sourceTree = "<group>"; };
+		000000000000000000000032 /* LiveCourseWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveCourseWidget.swift; sourceTree = "<group>"; };
+		000000000000000000000035 /* LiveCourseWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = LiveCourseWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000042 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000000000019 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000020 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000038 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000009 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000007 /* Application Course.app */,
+				000000000000000000000008 /* CoursesUITests.xctest */,
+				000000000000000000000035 /* LiveCourseWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000001 /* CoursesApp.swift */,
+				000000000000000000000002 /* CoursesBrowser.swift */,
+				000000000000000000000030 /* LiveCourseAttributes.swift */,
+				000000000000000000000003 /* Assets.xcassets */,
+				000000000000000000000004 /* iPhone.js */,
+				000000000000000000000005 /* Info.plist */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000B /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000006 /* CoursesUITests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000C = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000000A /* App */,
+				00000000000000000000000B /* Tests */,
+				00000000000000000000003D /* Widgets */,
+				000000000000000000000009 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		00000000000000000000003D /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000032 /* LiveCourseWidget.swift */,
+				000000000000000000000042 /* Info.plist */,
+			);
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		00000000000000000000001D /* Application Course */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000012 /* Build configuration list for PBXNativeTarget "Application Course" */;
+			buildPhases = (
+				000000000000000000000018 /* Sources */,
+				000000000000000000000019 /* Frameworks */,
+				00000000000000000000001C /* Resources */,
+				000000000000000000000040 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				00000000000000000000003F /* PBXTargetDependency */,
+			);
+			name = "Application Course";
+			productName = "Application Course";
+			productReference = 000000000000000000000007 /* Application Course.app */;
+			productType = "com.apple.product-type.application";
+		};
+		000000000000000000000022 /* CoursesUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000015 /* Build configuration list for PBXNativeTarget "CoursesUITests" */;
+			buildPhases = (
+				00000000000000000000001F /* Sources */,
+				000000000000000000000020 /* Frameworks */,
+				000000000000000000000021 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				000000000000000000000025 /* PBXTargetDependency */,
+			);
+			name = CoursesUITests;
+			productName = CoursesUITests;
+			productReference = 000000000000000000000008 /* CoursesUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		000000000000000000000036 /* LiveCourseWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00000000000000000000003C /* Build configuration list for PBXNativeTarget "LiveCourseWidget" */;
+			buildPhases = (
+				000000000000000000000037 /* Sources */,
+				000000000000000000000038 /* Frameworks */,
+				000000000000000000000039 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LiveCourseWidget;
+			productName = LiveCourseWidget;
+			productReference = 000000000000000000000035 /* LiveCourseWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000023 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 2730;
+				LastUpgradeCheck = 2730;
+				TargetAttributes = {
+					00000000000000000000001D = {
+						CreatedOnToolsVersion = 27.3;
+					};
+					000000000000000000000022 = {
+						CreatedOnToolsVersion = 27.3;
+						TestTargetID = 00000000000000000000001D;
+					};
+					000000000000000000000036 = {
+						CreatedOnToolsVersion = 27.3;
+					};
+				};
+			};
+			buildConfigurationList = 00000000000000000000000F /* Build configuration list for PBXProject "Application Course" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = fr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				fr,
+				Base,
+			);
+			mainGroup = 00000000000000000000000C;
+			productRefGroup = 000000000000000000000009 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				00000000000000000000001D /* Application Course */,
+				000000000000000000000022 /* CoursesUITests */,
+				000000000000000000000036 /* LiveCourseWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		00000000000000000000001C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00000000000000000000001A /* Assets.xcassets in Resources */, AB0000000000000000000011,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000021 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000039 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000018 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000016 /* CoursesApp.swift in Sources */,
+				000000000000000000000017 /* CoursesBrowser.swift in Sources */,
+				000000000000000000000031 /* LiveCourseAttributes.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000001F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00000000000000000000001E /* CoursesUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000037 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000033 /* LiveCourseAttributes.swift in Sources */,
+				000000000000000000000034 /* LiveCourseWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		000000000000000000000025 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 00000000000000000000001D /* Application Course */;
+			targetProxy = 000000000000000000000024 /* PBXContainerItemProxy */;
+		};
+		00000000000000000000003F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 000000000000000000000036 /* LiveCourseWidget */;
+			targetProxy = 00000000000000000000003E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		00000000000000000000000D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		00000000000000000000000E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		000000000000000000000010 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = App/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Course;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.food-and-drink";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.applicationcourse;
+				PRODUCT_NAME = "Application Course";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+			};
+			name = Debug;
+		};
+		000000000000000000000011 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = App/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Course;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.food-and-drink";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.applicationcourse;
+				PRODUCT_NAME = "Application Course";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+			};
+			name = Release;
+		};
+		000000000000000000000013 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSAppTransportSecurity_NSAllowsLocalNetworking = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.applicationcourse.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = iphonesimulator;
+				TEST_TARGET_NAME = "Application Course";
+			};
+			name = Debug;
+		};
+		000000000000000000000014 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSAppTransportSecurity_NSAllowsLocalNetworking = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.applicationcourse.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = iphonesimulator;
+				TEST_TARGET_NAME = "Application Course";
+			};
+			name = Release;
+		};
+		00000000000000000000003A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Widgets/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.applicationcourse.liveactivity;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		00000000000000000000003B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Widgets/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.applicationcourse.liveactivity;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00000000000000000000000F /* Build configuration list for PBXProject "Application Course" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000000D /* Debug */,
+				00000000000000000000000E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000012 /* Build configuration list for PBXNativeTarget "Application Course" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000010 /* Debug */,
+				000000000000000000000011 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000015 /* Build configuration list for PBXNativeTarget "CoursesUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000013 /* Debug */,
+				000000000000000000000014 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00000000000000000000003C /* Build configuration list for PBXNativeTarget "LiveCourseWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000003A /* Debug */,
+				00000000000000000000003B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000000023 /* Project object */;
+}

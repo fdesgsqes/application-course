@@ -1,0 +1,15 @@
+{
+  "name": "application-course",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Application Course - liste de courses familiale securisee.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "echo Static app ready",
+    "netlify:dev": "netlify dev"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^10.7.9"
+  }
+}
